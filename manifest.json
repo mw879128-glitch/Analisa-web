@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Chrome CDP Network & Command Analyzer",
+  "version": "1.0.0",
+  "description": "Membaca dan menganalisis seluruh request, payload, dan response body situs web menggunakan Chrome DevTools Protocol.",
+  "permissions": [
+    "debugger",
+    "activeTab",
+    "sidePanel",
+    "tabs"
+  ],
+  "action": {
+    "default_title": "Buka Network Analyzer"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
+
