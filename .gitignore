@@ -1,0 +1,15 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# Extension packaging files
+*.pem
+*.crx
+*.zip
+
+# Logs
+*.log
